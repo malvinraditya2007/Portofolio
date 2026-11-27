@@ -7,36 +7,36 @@
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
 </p>
 
-Personal portfolio website of **Malvin Raditya Nugraha** — AI & Software Engineer specializing in Machine Learning and Software Development. Designed with a clean editorial & engineering aesthetic, high performance, and smooth micro-interactions.
+Personal portfolio website of **Malvin Raditya Nugraha — Software Engineer & Data Enthusiast**, a Computer Science undergraduate at BINUS University specializing in Artificial Intelligence. My primary career focus is software engineering, with project experience in frontend development, backend APIs, and relational databases. Machine learning projects have also given me experience in data preparation, analysis, and model evaluation, supporting my interest in opportunities in data.
 
 > [!NOTE]
-> This website is built using **pure Vanilla HTML5, modern CSS3, and ES6+ JavaScript** with zero external dependencies and zero bundlers. The previous React 19 version is preserved on the [`react-version`](../../tree/react-version) branch.
+> This website uses **HTML5, CSS3, and vanilla JavaScript**, with no JavaScript packages, bundler, or build step. Fonts load from Google Fonts. The previous React version is preserved on the [`react-version`](../../tree/react-version) branch.
 
 ---
 
 ## 🌟 Key Features
 
-* **⚡ Zero Build Step & Ultra-Fast**: Pure static site with instant page loads, zero npm packages, and zero compilation pipeline.
-* **🌓 Dual Theme (Light & Dark)**: Smooth theme switching with animated Sun/Moon morphing and `localStorage` persistence.
-* **🕒 Live Clocks**: Real-time Asia/Jakarta timezone clock in the Hero section and dynamic local visitor time in the Footer.
-* **📄 Interactive CV Viewer**: In-modal scrollable CV preview with high-resolution rendering and instant PDF download.
-* **🚀 Project Case Study Modals**: In-depth modal dialogs for each featured project featuring architecture overviews, tech badges, and key outcomes without page reloads.
-* **🎯 Terminal-Style Core Stack**: Interactive skills matrix with official brand SVGs, tab-aligned layout, and reactive glow effects.
-* **🖱️ Custom Hardware-Accelerated Cursor**: Sleek trailing cursor for desktop mice with magnetic element interactions.
-* **📱 Fully Responsive**: Pixel-perfect adaptation across mobile, tablet, and widescreen desktop displays.
+* **⚡ Static Site**: Runs without installing packages or compiling assets.
+* **🌓 Light & Dark Themes**: Animated theme icons and a theme preference saved in `localStorage`.
+* **🕒 Live Clocks**: Asia/Jakarta time in the Hero section and the visitor's local time in the Footer.
+* **📄 CV Viewer**: Scrollable CV image preview with a PDF download link.
+* **🚀 Project Details**: Modals show each project's role, team, timeline, personal contributions, key features, and tech stack, with repository and demo links where available.
+* **🎯 Core Stack**: Technology icons grouped by area, with tooltips and hover effects.
+* **🧩 Technical Capabilities**: Seven areas covering frontend, backend, database design, data processing, machine learning, computer vision, and natural language processing.
+* **🖱️ Custom Cursor**: A trailing cursor with hover expansion on devices with a mouse or other fine pointer.
+* **📱 Responsive Layouts**: Navigation, project cards, and capability grids adapt to different screen widths.
 
 ---
 
 ## 🛠️ Core Tech Stack
 
-### 💻 Programming Languages
-`Python` • `JavaScript` • `C`
+Languages and tools used across my projects. The portfolio website itself uses HTML, CSS, and JavaScript.
 
-### 🧠 AI & Machine Learning
-`NumPy` • `Pandas` • `Scikit-learn`
+### 💻 Programming Languages
+`Python` • `JavaScript` • `Java` • `C`
 
 ### 🌐 Web & Frontend
-`HTML5` • `CSS3` • `JavaScript (ES6+)`
+`React` • `HTML5` • `CSS3` • `JavaScript (ES6+)` • `Tailwind CSS`
 
 ### ⚙️ Backend Development
 `Node.js` • `Express.js`
@@ -44,20 +44,26 @@ Personal portfolio website of **Malvin Raditya Nugraha** — AI & Software Engin
 ### 🗄️ Database
 `MySQL`
 
-### 🔧 Tools & Workflow
-`GitHub` • `VS Code` • `Google Colab`
+### 🧠 AI & Machine Learning
+`NumPy` • `Pandas` • `Scikit-learn` • `OpenCV`
+
+### 🔧 Tools & Technologies
+`GitHub` • `VS Code` • `Google Colab` • `Hugging Face Spaces`
 
 ---
 
 ## 📂 Featured Projects
 
-| Project | Category | Description | Stack |
+| Project | My Role | Description | Stack |
 | :--- | :--- | :--- | :--- |
-| **SentimenID** | NLP / Machine Learning | A web app that detects hate speech and abusive language in Indonesian tweets | Python, Scikit-learn, Streamlit |
-| **TrashClassifier** | Computer Vision | A web app that classifies waste photos into paper, glass, and plastic | Python, Scikit-learn, OpenCV, Streamlit |
-| **Pinjemin** | Peer-to-Peer Lending Platform | A peer-to-peer platform for neighbors to lend and borrow items | Node.js, Express.js, HTML, CSS, JavaScript |
-| **EUR/USD Prediction** | Time Series / Quantitative ML | A web app that predicts the next 15-minute Close price of EUR/USD | Python, NumPy, Scikit-learn, Streamlit |
-| **Tutorin** | Peer Tutoring Platform | A peer tutoring platform connecting students with mentors for 1-on-1 online sessions | MySQL, Node.js, Express.js |
+| **[Pinjemin](https://github.com/malvinraditya2007/Pinjemin)** | Project Lead & Full-Stack Developer | A platform for neighbors to lend and borrow items | Node.js, Express.js, HTML, CSS, JavaScript, PostgreSQL, Prisma, Leaflet.js |
+| **[JastipHub](https://github.com/malvinraditya2007/JastipHub)** | Frontend & Database Developer | Shopping trip discovery, trip management, reviews, and WhatsApp contact | React, Tailwind CSS, Node.js, Express.js, TiDB/MySQL, Cloudinary |
+| **[Tutorin](https://github.com/malvinraditya2007/Tutorin)** | Database Developer | A peer tutoring platform connecting students with mentors for 1-on-1 sessions | MySQL, Node.js, Express.js, React, Tailwind CSS |
+| **[SentimenID](https://github.com/malvinraditya2007/SentimenID)** | Project Lead & ML Engineer | Hate speech and abusive language detection in Indonesian tweets | Python, Scikit-learn, Streamlit |
+| **[TrashClassifier](https://github.com/malvinraditya2007/TrashClassifier)** | Machine Learning Engineer | Waste photo classification into paper, glass, and plastic | Python, Scikit-learn, OpenCV, Streamlit |
+| **[EUR/USD Prediction](https://github.com/malvinraditya2007/EUR-USD-Prediction)** | Machine Learning Engineer | Next-candle EUR/USD Close price prediction | Python, NumPy, Pandas, Scikit-learn, Streamlit |
+
+The stack column describes each project as a whole. Personal responsibilities are detailed in the portfolio's **My Role & Key Contributions** section.
 
 ---
 
@@ -66,13 +72,15 @@ Personal portfolio website of **Malvin Raditya Nugraha** — AI & Software Engin
 No dependencies or build tools are required. You can simply open `index.html` directly in your browser, or spin up a local development server:
 
 ### Option 1: Python
+
 ```bash
 python -m http.server 3000
 ```
 
 ### Option 2: Node.js (npx)
+
 ```bash
-npx serve .
+npx serve . --listen 3000
 ```
 
 Then visit **`http://localhost:3000`** in your browser.
@@ -89,7 +97,8 @@ Portofolio/
 ├── assets/              # Static assets & media
 │   ├── Malvin-Raditya-CV.pdf
 │   ├── Malvin-Raditya-CV.webp
-│   └── images/          # Project covers, previews, & thumbnails
+│   ├── profile.webp     # About section photo
+│   └── images/projects/ # Project covers and previews
 └── README.md            # Project documentation
 ```
 

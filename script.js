@@ -5,6 +5,35 @@
 
 // ── Project Data Registry ──
 const PROJECTS_DATA = {
+  jastiphub: {
+    id: 6,
+    slug: "jastiphub",
+    title: "JastipHub",
+    category: "Full-Stack / Travel Marketplace",
+    role: "Frontend & Database Developer",
+    team: "Team of 2",
+    period: "Oct 2026 - Nov 2026",
+    year: "2026",
+    contributions: [
+      "Designed and implemented the relational database schema to manage users, trips, favorites, and reviews.",
+      "Developed responsive React pages for trip discovery, trip details, and trip management, integrating backend APIs to create, edit, and save trips."
+    ],
+    heroImg: "assets/images/projects/jastiphub-frontpage.webp",
+    frontImg: "assets/images/projects/jastiphub-frontpage.webp",
+    tagline: "A personal shopping platform connecting travelers and shoppers through destination-based trips and WhatsApp.",
+    stack: ["React", "Vite", "Tailwind CSS", "Node.js", "Express.js", "TiDB / MySQL", "Cloudinary"],
+    features: [
+      "Trip discovery with search, country and date filters, and sorting.",
+      "Trip creation with destinations, schedules, stores, fees, and draft or published status.",
+      "My Trips for managing created trips and saved favorites.",
+      "WhatsApp contact flow with contact history on the user's profile.",
+      "Post-trip ratings and optional photo reviews for users who previously opened a trip's contact.",
+      "Account authentication, recovery codes, and photo uploads."
+    ],
+    links: {
+      repo: "https://github.com/malvinraditya2007/JastipHub"
+    }
+  },
   sentimenid: {
     id: 1,
     slug: "sentimenid",
@@ -15,7 +44,7 @@ const PROJECTS_DATA = {
     period: "Mar 2026 - Jun 2026",
     contributions: [
       "Led development of a tweet sentiment classifier, from data preprocessing to final evaluation.",
-      "Built and compared KNN, Logistic Regression, Naive Bayes, and Random Forest using Count and TF-IDF features, achieving a 76.4% F1-score."
+      "Compared KNN, Logistic Regression, Naive Bayes, and Random Forest using BoW and TF-IDF."
     ],
     heroImg: "assets/images/projects/sentimenid-inside.webp",
     frontImg: "assets/images/projects/sentimenid-frontpage.webp",
@@ -33,11 +62,6 @@ const PROJECTS_DATA = {
       "Four models compared: KNN, Logistic Regression, Naive Bayes, and Random Forest.",
       "Count and TF-IDF feature extraction to evaluate which text representation performs best.",
       "Pre-trained models and vectorizers saved for real-time inference in the app."
-    ],
-    impact: [
-      "Helps detect and flag harmful Indonesian-language content on social platforms.",
-      "Provides transparent performance comparisons across classical ML algorithms on the same dataset.",
-      "Serves as an effective baseline for automated content moderation workflows."
     ],
     links: {
       live: "https://huggingface.co/spaces/MalvinR/SentimenID",
@@ -76,11 +100,6 @@ const PROJECTS_DATA = {
       "Accelerated feature computation utilizing parallel computing via Joblib.",
       "Grouped 5-fold cross-validation preventing data leakage across augmented samples."
     ],
-    impact: [
-      "Supports automated and accurate recycling sorting workflows.",
-      "Demonstrates high-performance classical computer vision pipeline without requiring heavy deep neural nets.",
-      "Spreads awareness on proper recyclable waste separation through an accessible web tool."
-    ],
     links: {
       live: "https://huggingface.co/spaces/Gutstavo/TrashClassifier",
       repo: "https://github.com/malvinraditya2007/TrashClassifier"
@@ -95,8 +114,9 @@ const PROJECTS_DATA = {
     team: "Team of 5",
     period: "Feb 2026 - May 2026",
     contributions: [
-      "Led development of a peer-to-peer lending platform, building REST APIs (Node.js, Express) for the borrow request, owner approval, and item return flow.",
-      "Built the frontend with HTML, CSS, and JavaScript, including an interactive Leaflet.js location map."
+      "Led a 5-member development team, coordinating frontend and backend development.",
+      "Developed the backend application using Node.js and Express.js, implementing REST APIs, authentication, and core lending business logic.",
+      "Built a responsive frontend with interactive Leaflet.js maps for location-based item discovery."
     ],
     heroImg: "assets/images/projects/pinjemin-inside.webp",
     frontImg: "assets/images/projects/pinjemin-frontpage.webp",
@@ -119,11 +139,6 @@ const PROJECTS_DATA = {
       "Interactive Leaflet map with GPS-based location detection.",
       "Dashboard showing borrowing metrics and pending requests.",
       "Reviews and trust score to build community trust after each loan."
-    ],
-    impact: [
-      "Encourages sharing rarely used items instead of buying new ones.",
-      "Helps neighbors find available items close to them.",
-      "Builds trust between users through ratings and a reputation system."
     ],
     links: {
       live: "https://pinjemin-frontend.vercel.app/",
@@ -163,11 +178,6 @@ const PROJECTS_DATA = {
       "Comprehensive Exploratory Data Analysis (EDA) with OHLC distributions, Pearson correlation heatmaps, scatter plots, and yearly boxplots.",
       "Interactive Streamlit web app deployed on Hugging Face Spaces with live OHLC form input and trend signals (UPTREND / DOWNTREND)."
     ],
-    impact: [
-      "Provides short-term forex direction forecasting while outperforming naive baselines.",
-      "Demonstrates core mathematical ML principles from first principles using pure vector math in NumPy.",
-      "Offers actionable visual trading signals and price delta calculations."
-    ],
     links: {
       live: "https://huggingface.co/spaces/MalvinR/EURUSD_Prediction_App",
       repo: "https://github.com/malvinraditya2007/EUR-USD-Prediction"
@@ -178,7 +188,7 @@ const PROJECTS_DATA = {
     slug: "tutorin",
     title: "Tutorin",
     category: "Peer Tutoring Platform",
-    role: "Backend & Database Developer",
+    role: "Database Developer",
     team: "Team of 5",
     period: "Dec 2025 - Mar 2026",
     contributions: [
@@ -194,8 +204,7 @@ const PROJECTS_DATA = {
       "Express.js",
       "React",
       "Tailwind CSS",
-      "JWT / bcrypt",
-      "Zod"
+      "JWT / bcrypt"
     ],
     features: [
       "Mentor discovery and booking with calendar-based availability slots.",
@@ -204,11 +213,6 @@ const PROJECTS_DATA = {
       "Mentor wallet with earnings tracking and withdrawals.",
       "Sessions coordinated over Discord with per-mentor invite links.",
       "Role-based access for visitors, students, and mentors, with email/password auth and JWT via httpOnly cookies."
-    ],
-    impact: [
-      "Connects mentees and mentors safely and transparently.",
-      "Protects both sides through escrow, releasing payment only after a session is done.",
-      "Gives mentors an income stream while the platform earns from the service fee."
     ],
     links: {
       repo: "https://github.com/malvinraditya2007/Tutorin"
@@ -481,7 +485,11 @@ function populateProjectModal(project) {
   if (roleEl) roleEl.textContent = project.role || "Developer";
 
   const teamEl = document.getElementById("case-team");
-  if (teamEl) teamEl.textContent = project.team || "";
+  if (teamEl) {
+    teamEl.textContent = project.team || "";
+    teamEl.hidden = !project.team;
+    teamEl.previousElementSibling.hidden = !project.team;
+  }
 
   const periodEl = document.getElementById("case-period");
   if (periodEl) periodEl.textContent = project.period || project.year || "";
@@ -542,15 +550,6 @@ function populateProjectModal(project) {
     const li = document.createElement("li");
     li.innerHTML = `<span class="bullet"></span><span>${feat}</span>`;
     featuresList.appendChild(li);
-  });
-
-  // Outcome & Impact
-  const impactList = document.getElementById("case-impact-list");
-  impactList.innerHTML = "";
-  project.impact.forEach((imp) => {
-    const li = document.createElement("li");
-    li.innerHTML = `<span class="bullet"></span><span>${imp}</span>`;
-    impactList.appendChild(li);
   });
 
   // Tech Stack Badges
